@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+pydantic
+# only for tests:
+pytest
+httpx

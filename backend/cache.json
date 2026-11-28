@@ -1,0 +1,60 @@
+{
+ "425c2978651c1f5645cafc2d206fc319b38d83aa058cc7ef7108e8e7a8e8332b": [
+  {
+   "name": "variable_equals",
+   "params": {
+    "var_name": "name",
+    "expected": "hania"
+   }
+  }
+ ],
+ "2cd94d55aef4a13b89fdeb8603a9997f128a73a26227b5740842911c4fe323c0": [
+  "Look at line 1 where the variable is first initialized.",
+  "Check the value currently stored inside the 'name' variable.",
+  "The variable was assigned the name \"Zainab\" instead of the intended name \"hania\".",
+  "Change the string assigned to the variable to \"hania\"."
+ ],
+ "859c6f68c4db79ed057745b3fe25063474ad904546c3a7ba3744714379fd862e": [
+  {
+   "name": "list_is_sorted",
+   "params": {
+    "var_name": "nums"
+   }
+  }
+ ],
+ "e2fb281ef63f41c8986dd8f1d5fa979b265fa84a7354b85129441cc79ec337fa": [
+  "Look at the inner loop range definition on line 4.",
+  "Check the upper bound calculation for the inner loop variable `j`.",
+  "Subtracting `2` instead of `1` in `n - i - 2` causes the inner loop to skip checking the last pair of elements in each pass.",
+  "Change `n - i - 2` to `n - i - 1` so all necessary adjacent elements are compared."
+ ],
+ "78f25d48e40696f40344b35a41987b999cc5584fbeb11650f412fb6a8a99c9ab": [
+  {
+   "name": "no_orphan_nodes",
+   "params": {
+    "root_var": "head"
+   }
+  }
+ ],
+ "49a645bfc240ba510da675901c3217ae1aeacdaf0d84d74db13b1e3a6b6e6d65": [
+  "Look at the `insert_after_head` function on lines 6 through 9.",
+  "Check how the `node` you create connects to the existing nodes in the list.",
+  "When you insert a new node after the head, the old node that used to be second gets disconnected and orphaned.",
+  "You need to make sure the new node points to the old second node before you update the head's next pointer."
+ ],
+ "ac4a46549b51572d1d8d03fca7056a0470dc35dea83a5ba024389188841c2e3b": [
+  {
+   "name": "variable_equals",
+   "params": {
+    "var_name": "result",
+    "expected": 15
+   }
+  }
+ ],
+ "042161cd9a2d0cad7cada48e6e460623943ac499c36452b18c88829d0f7ccae9": [
+  "Look at the loop on line 3 where the summation happens.",
+  "Pay attention to the start value used in the range function.",
+  "The range starts at index 1, which completely skips the first element of the list, 4.",
+  "Change the range start from 1 to 0 so all elements are included."
+ ]
+}
