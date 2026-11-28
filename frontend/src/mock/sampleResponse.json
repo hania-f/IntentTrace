@@ -1,0 +1,638 @@
+{
+ "trace": {
+  "steps": [
+   {
+    "step": 1,
+    "line": 16,
+    "event": "line",
+    "func": "<module>",
+    "depth": 0,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     }
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     }
+    ],
+    "edges": [],
+    "created_ids": [
+     "n1"
+    ]
+   },
+   {
+    "step": 2,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 3
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     }
+    ],
+    "edges": [],
+    "created_ids": []
+   },
+   {
+    "step": 3,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 3
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     }
+    ],
+    "edges": [],
+    "created_ids": []
+   },
+   {
+    "step": 4,
+    "line": 9,
+    "event": "line",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 3
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     }
+    ],
+    "edges": [],
+    "created_ids": [
+     "n2"
+    ]
+   },
+   {
+    "step": 5,
+    "line": 11,
+    "event": "line",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 3
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 6,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 8
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 7,
+    "line": 13,
+    "event": "line",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 8
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 8,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 8
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 9,
+    "line": 9,
+    "event": "line",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 8
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": [
+     "n3"
+    ]
+   },
+   {
+    "step": 10,
+    "line": 9,
+    "event": "return",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 8
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 11,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 9
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 12,
+    "line": 7,
+    "event": "call",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 9
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 13,
+    "line": 9,
+    "event": "line",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 9
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     },
+     {
+      "id": "n4",
+      "type": "Node",
+      "label": "9",
+      "fields": {
+       "val": 9
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": [
+     "n4"
+    ]
+   },
+   {
+    "step": 14,
+    "line": 9,
+    "event": "return",
+    "func": "insert",
+    "depth": 2,
+    "locals": {
+     "root": null,
+     "val": 9
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     },
+     {
+      "id": "n4",
+      "type": "Node",
+      "label": "9",
+      "fields": {
+       "val": 9
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   },
+   {
+    "step": 15,
+    "line": 14,
+    "event": "return",
+    "func": "insert",
+    "depth": 1,
+    "locals": {
+     "root": {
+      "ref": "n1"
+     },
+     "val": 9
+    },
+    "nodes": [
+     {
+      "id": "n1",
+      "type": "Node",
+      "label": "5",
+      "fields": {
+       "val": 5
+      }
+     },
+     {
+      "id": "n2",
+      "type": "Node",
+      "label": "3",
+      "fields": {
+       "val": 3
+      }
+     },
+     {
+      "id": "n3",
+      "type": "Node",
+      "label": "8",
+      "fields": {
+       "val": 8
+      }
+     },
+     {
+      "id": "n4",
+      "type": "Node",
+      "label": "9",
+      "fields": {
+       "val": 9
+      }
+     }
+    ],
+    "edges": [
+     {
+      "from": "n1",
+      "to": "n2",
+      "label": "left"
+     }
+    ],
+    "created_ids": []
+   }
+  ],
+  "truncated": false,
+  "error": null
+ },
+ "checks": [
+  {
+   "name": "child_linked_after_insert",
+   "params": {
+    "parent": "n1",
+    "side": "right",
+    "expected_val": 8
+   }
+  }
+ ],
+ "failing_step": 9,
+ "failing_check": "child_linked_after_insert",
+ "offending_nodes": [
+  "n3"
+ ],
+ "hints": [
+  "Look at the right-hand branch of insert(), around the moment 8 is added.",
+  "Compare the left branch (line 11) with the right branch (line 13). One of them uses the value that insert() returns.",
+  "insert(root.right, val) builds the new Node(8) and returns it, but the return value is thrown away, so n1.right is never set and n3 floats unlinked.",
+  "Change line 13 to: root.right = insert(root.right, val)"
+ ],
+ "source": "fallback"
+}
