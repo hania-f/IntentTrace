@@ -20,7 +20,7 @@ An intent-aware Python debugger for students. Describe what your code should do 
 |---|---|
 | 🌐 **Live app** | https://intent-trace-two.vercel.app/ |
 | 🎬 **Demo video (≤ 2 min)** | https://youtu.be/hdWj_ky9Er8 |
-| 📊 **Pitch deck** | [`IntentTrace-Pitch.pptx`](IntentTrace-Pitch.pptx) |
+| 📊 **Pitch deck** | [`IntentTrace-Pitch.pdf`](IntentTrace-Pitch.pdf) |
 | ⚙️ **API health check** | https://intent-trace.onrender.com/health |
 
 > The free-tier backend sleeps when idle, so the first request after a pause can take up to ~50 seconds to wake it. Open the live app once before testing.
