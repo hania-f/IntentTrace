@@ -4,7 +4,7 @@
 
 ### Debug against what you *meant*, not just what you wrote.
 
-An intent-aware Python debugger for students. Describe what your code should do in one sentence, and IntentTrace pinpoints the exact execution step where reality diverges from that intent, then coaches you toward the fix with four progressively revealing hints.
+An intent-aware Python debugger for students. Describe what your code should do in one sentence, and IntentTrace pinpoints the exact execution step where your code diverges from that intent, then coaches you toward the fix with four progressively revealing hints, instead of just giving you an answer without forcing you to think through AI chatbots.
 
 **CYE 2026 · Innovation Sprint Hackathon · Track: EdTech**
 
@@ -18,10 +18,10 @@ An intent-aware Python debugger for students. Describe what your code should do 
 
 | | |
 |---|---|
-| 🌐 **Live app** | https://YOUR-APP.vercel.app |
-| 🎬 **Demo video (≤ 2 min)** | https://YOUR-VIDEO-LINK |
+| 🌐 **Live app** | https://intent-trace-two.vercel.app/ |
+| 🎬 **Demo video (≤ 2 min)** | https://youtu.be/hdWj_ky9Er8 |
 | 📊 **Pitch deck** | [`docs/IntentTrace-Pitch.pdf`](docs/IntentTrace-Pitch.pdf) |
-| ⚙️ **API health check** | https://YOUR-API.onrender.com/health |
+| ⚙️ **API health check** | https://intent-trace.onrender.com/health |
 
 > The free-tier backend sleeps when idle, so the first request after a pause can take up to ~50 seconds to wake it. Open the live app once before testing.
 
@@ -222,7 +222,7 @@ The tracer, check engine, pipeline and LLM client use only the **Python standard
 | `@monaco-editor/react` (Monaco) | MIT | Code editor |
 | Cytoscape.js, `cytoscape-dagre` | MIT | Graph rendering and layout |
 
-## ✅ Originality statement
+##  Originality statement
 
 IntentTrace was designed and built by our team during the hackathon build window (Nov 17-28, 2026). The tracer, check engine, intent-to-check pipeline, hint system and UI are original work. The commit history reflects the actual development timeline. All third-party services, libraries and AI tools are disclosed above.
 
@@ -230,8 +230,8 @@ IntentTrace was designed and built by our team during the hackathon build window
 
 | Member | Role | Main contributions |
 |---|---|---|
-| **MEMBER 1 NAME** ([@github-handle](https://github.com/github-handle)) | Backend & AI | Execution tracer, check engine, LLM pipeline, FastAPI, tests |
-| **MEMBER 2 NAME** ([@github-handle](https://github.com/github-handle)) | Frontend & UX | React UI, graph/variable/call-tree views, hint experience, deployment, docs |
+| **Zainab Waqas Khan** ([@github-handle](https://github.com/Zainabwaqas100)) | Backend & AI | Execution tracer, check engine, LLM pipeline, FastAPI, tests |
+| **Hania Farooq** ([@github-handle](https://github.com/hania-f)) | Frontend & UX | React UI, graph/variable/call-tree views, hint experience, deployment, docs |
 
 ## ⚠️ Security notes and known limitations
 
