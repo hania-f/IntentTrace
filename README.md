@@ -112,7 +112,7 @@ flowchart LR
 | Frontend | React 18, Vite 5, Tailwind CSS 3, Monaco Editor, Cytoscape.js + dagre |
 | Backend | Python 3.11+, FastAPI, Uvicorn, Pydantic |
 | Execution tracing | Python `sys.settrace` inside an isolated `multiprocessing` (spawn) subprocess |
-| AI | Anthropic Claude API (default) or any OpenAI-compatible endpoint (e.g. Google Gemini) |
+| AI | Google Gemini API |
 | Hosting | Render (API) + Vercel (frontend) |
 
 ## 🚀 Run locally
@@ -194,8 +194,7 @@ The API runs on **Render** and the frontend on **Vercel**. Step-by-step instruct
 
 | Tool / API | Used for |
 |---|---|
-| **Anthropic Claude API** | Runtime: translating intent into checks and writing hints for custom code |
-| **Google Gemini API** *(optional, OpenAI-compatible endpoint)* | Runtime alternative to Claude, selectable through environment variables |
+| **Google Gemini API** | Runtime: translating intent into checks and writing hints for custom code |
 | **Claude (Anthropic)** as an AI coding assistant | Development support during the build; all code was reviewed and integrated by the team |
 | **Google Fonts** (Sora, JetBrains Mono) | UI typography (SIL Open Font License) |
 | **jsDelivr CDN** | Monaco Editor loads its editor assets from this CDN at runtime (default behavior of `@monaco-editor/react`) |
@@ -230,8 +229,8 @@ IntentTrace was designed and built by our team during the hackathon build window
 
 | Member | Role | Main contributions |
 |---|---|---|
-| **Zainab Waqas Khan** ([@github-handle](https://github.com/Zainabwaqas100)) | Backend & AI | Execution tracer, check engine, LLM pipeline, FastAPI, tests |
-| **Hania Farooq** ([@github-handle](https://github.com/hania-f)) | Frontend & UX | React UI, graph/variable/call-tree views, hint experience, deployment, docs |
+| **Zainab Waqas Khan** ([Zainabwaqas100](https://github.com/Zainabwaqas100)) | Backend & AI | Execution tracer, check engine, LLM pipeline, FastAPI, tests |
+| **Hania Farooq** ([hania-f](https://github.com/hania-f)) | Frontend & UX | React UI, graph/variable/call-tree views, hint experience, deployment, docs |
 
 ## ⚠️ Security notes and known limitations
 
