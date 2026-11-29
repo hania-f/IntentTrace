@@ -157,9 +157,7 @@ All configuration is through environment variables. See [`.env.example`](.env.ex
 
 | Variable | Purpose | Default |
 |---|---|---|
-| `ANTHROPIC_API_KEY` | Enables LLM features with Claude | *(unset: demos + fallback only)* |
-| `INTENTTRACE_MODEL` | Claude model name | `claude-sonnet-5-5` |
-| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | Use an OpenAI-compatible provider (e.g. Gemini) instead of Claude | *(unset)* |
+| `LLM_BASE_URL`, `LLM_API_KEY`, `LLM_MODEL` | Use an OpenAI-compatible provider (e.g. Gemini) | *(unset: demos + fallback only)* |
 | `ALLOWED_ORIGINS` | Comma-separated CORS origins | `http://localhost:5173,http://127.0.0.1:5173` |
 | `DEMO_LLM_HINTS` | Set to `1` to have the LLM write hints for the demos | off |
 | `VITE_API_BASE` *(frontend, build-time)* | Backend URL | `http://localhost:8000` |
